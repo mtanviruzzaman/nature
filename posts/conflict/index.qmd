@@ -1,5 +1,5 @@
 ---
-title: "What it takes to stay close"
+title: "Getting past who's right"
 author: "Mohammad Tanviruzzaman"
 date: "2026-11-09"
 categories: [life, psychology]
@@ -9,5 +9,10 @@ categories: [life, psychology]
 - Difficult Conversations by Patton et al
 - Interpersonal Conflict by Berry and Hocker
 - Permission to Feel by Brackett
+
+<!--
+
 - The Seven Principles for Making Marriage Work by Gottman and Silver
 - Raising an Emotionally Intelligent Child by Gottman and DeClaire
+
+-->

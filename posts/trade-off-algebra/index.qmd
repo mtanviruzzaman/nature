@@ -5,8 +5,6 @@ date: "2026-09-30"
 categories: [computation, math]
 ---
 
-**tl;dr**
-
 > When extending a definition or operation, we favor choices that preserve useful general rules.
 
 ## $x^0$
